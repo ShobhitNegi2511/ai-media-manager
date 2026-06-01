@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette — deep obsidian + gold luxury -->
+    <color name="primary">#C9A84C</color>
+    <color name="primaryDark">#0A0A0F</color>
+    <color name="primary_dark">#0A0A0F</color>
+
+    <!-- Accent — warm gold -->
+    <color name="accent">#C9A84C</color>
+    <color name="accentLight">#E8C96D</color>
+    <color name="accentDim">#7A6530</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#07070D</color>
+    <color name="surface">#111118</color>
+    <color name="surfaceVariant">#1A1A24</color>
+    <color name="surfaceElevated">#1F1F2C</color>
+
+    <!-- States -->
+    <color name="success">#22C55E</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Basic -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#F2EFE8</color>
+    <color name="textSecondary">#7A7A8C</color>
+    <color name="textTertiary">#3E3E50</color>
+
+    <!-- Misc -->
+    <color name="divider">#1E1E2A</color>
+    <color name="scoreHigh">#22C55E</color>
+    <color name="scoreMid">#F59E0B</color>
+    <color name="scoreLow">#EF4444</color>
+    <color name="ripple">#20C9A84C</color>
+</resources>

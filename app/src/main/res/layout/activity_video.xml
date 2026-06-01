@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:gravity="center">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/background"
+        app:titleTextColor="@color/textPrimary"
+        app:navigationIconTint="@color/accent"
+        android:layout_gravity="top" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- Icon -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🎬" android:textSize="56sp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Status -->
+        <TextView android:id="@+id/tvStatus"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Starting…"
+            android:textColor="@color/textPrimary"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif-light"
+            android:gravity="center"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Progress -->
+        <ProgressBar android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="6dp"
+            android:max="100"
+            android:progressTint="@color/accent"
+            android:progressBackgroundTint="@color/surfaceVariant"
+            android:layout_marginBottom="10dp" />
+
+        <TextView android:id="@+id/tvPercent"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="@color/accent"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Watch Video (ExoPlayer in-app) — shown when done -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnWatch"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="▶  Watch Video"
+            android:textColor="@color/black"
+            android:backgroundTint="@color/accent"
+            app:cornerRadius="14dp"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- Download / Open externally -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDownload"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Open in External Player"
+            android:textColor="@color/accent"
+            app:strokeColor="@color/accentDim"
+            app:strokeWidth="1dp"
+            app:cornerRadius="14dp"
+            android:backgroundTint="@android:color/transparent"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <!-- Cancel -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Cancel"
+            android:textColor="@color/textSecondary"
+            app:strokeColor="@color/divider"
+            app:strokeWidth="1dp"
+            app:cornerRadius="14dp"
+            android:backgroundTint="@android:color/transparent"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+    </LinearLayout>
+
+</LinearLayout>

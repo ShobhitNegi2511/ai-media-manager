@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Media Manager</string>
+    <string name="section_title">Section</string>
+    <string name="hint_topic">Enter topic (e.g. fitness, AI, food…)</string>
+    <string name="btn_search">Find Ideas</string>
+    <string name="btn_trending">🔥 Trending Now</string>
+    <string name="btn_history">📖 History</string>
+    <string name="empty_state">Nothing here yet. Try refreshing!</string>
+    <string name="loading">Loading…</string>
+    <string name="server_ip">Server IP Address</string>
+    <string name="server_port">Server Port</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="save">Save</string>
+    <string name="ping">Ping Server</string>
+    <string name="clear_cache">Clear Cache</string>
+</resources>

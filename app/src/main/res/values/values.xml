@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_md">14dp</dimen>
+    <dimen name="corner_radius_lg">20dp</dimen>
+    <dimen name="spacing_xs">6dp</dimen>
+    <dimen name="spacing_sm">12dp</dimen>
+    <dimen name="spacing_md">20dp</dimen>
+    <dimen name="spacing_lg">28dp</dimen>
+    <dimen name="stroke_width">1dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+</resources>

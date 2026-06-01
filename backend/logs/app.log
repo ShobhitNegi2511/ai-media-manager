@@ -1,0 +1,476 @@
+2026-04-27 08:34:33 [INFO] app: Flask app created — routes registered
+2026-04-27 08:34:33 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-27 08:34:34 [INFO] youtube: YouTube API → 15 trending videos
+2026-04-27 08:34:34 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 120-123: character maps to <undefined>
+2026-04-27 08:34:37 [ERROR] reddit: Reddit PRAW error (r/popular): received 401 HTTP response
+2026-04-27 08:34:39 [ERROR] reddit: Reddit PRAW error (r/all): received 401 HTTP response
+2026-04-27 08:34:40 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-27 08:34:40 [INFO] app: Trend cache pre-warmed
+2026-04-27 08:39:02 [INFO] app: Flask app created — routes registered
+2026-04-27 08:39:02 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-27 08:39:02 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 360-363: character maps to <undefined>
+2026-04-27 08:39:02 [INFO] app: Trend cache pre-warmed
+2026-04-27 08:43:15 [INFO] app: Flask app created — routes registered
+2026-04-27 08:43:15 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-27 08:43:15 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 360-363: character maps to <undefined>
+2026-04-27 08:43:15 [INFO] app: Trend cache pre-warmed
+2026-04-27 08:48:53 [INFO] cache: Cache cleared
+2026-04-27 08:51:13 [INFO] youtube: YouTube API → 30 trending videos
+2026-04-27 08:51:13 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 360-363: character maps to <undefined>
+2026-04-27 08:51:15 [ERROR] reddit: Reddit PRAW error (r/popular): received 401 HTTP response
+2026-04-27 08:51:17 [ERROR] reddit: Reddit PRAW error (r/all): received 401 HTTP response
+2026-04-27 08:51:18 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-27 08:51:18 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 351: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 351: character maps to <undefined>[0m
+2026-04-27 08:54:56 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 360-363: character maps to <undefined>
+2026-04-27 08:54:56 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 351: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 351: character maps to <undefined>[0m
+2026-04-27 08:54:58 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 360-363: character maps to <undefined>
+2026-04-27 08:54:58 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:54:59 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:54:59 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:54:59 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:54:59 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:55:00 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:55:00 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:55:01 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:55:01 [INFO] route.trends: GET /trends → 0 items (source=reddit)
+2026-04-27 08:55:01 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:55:02 [INFO] route.trends: GET /trends → 0 items (source=news)
+2026-04-27 08:55:02 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:55:02 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:55:17 [ERROR] scraper: Fetcher YouTube failed: 'charmap' codec can't encode characters in position 361-364: character maps to <undefined>
+2026-04-27 08:55:17 [ERROR] route.trends: /trends error: 'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\trends.py"[0m, line [35m37[0m, in [35mget_trends[0m
+    [31mdatabase.save_trends_snapshot[0m[1;31m(src, src_items)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m80[0m, in [35msave_trends_snapshot[0m
+    [31m_cache_table.insert[0m[1;31m(payload)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode character '\U0001f534' in position 352: character maps to <undefined>[0m
+2026-04-27 08:55:31 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-04-27 08:55:32 [ERROR] reddit: PRAW subreddit error (r/health): received 401 HTTP response
+2026-04-27 08:55:34 [ERROR] reddit: PRAW subreddit error (r/medicine): received 401 HTTP response
+2026-04-27 08:55:35 [ERROR] reddit: PRAW subreddit error (r/nutrition): received 401 HTTP response
+2026-04-27 08:55:37 [INFO] news: NewsAPI search 'health' → 19 articles
+2026-04-27 08:55:37 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-04-27 08:55:46 [INFO] youtube: YouTube search 'health' → 10 videos
+2026-04-27 08:55:48 [ERROR] reddit: PRAW subreddit error (r/health): received 401 HTTP response
+2026-04-27 08:55:49 [ERROR] reddit: PRAW subreddit error (r/medicine): received 401 HTTP response
+2026-04-27 08:55:50 [ERROR] reddit: PRAW subreddit error (r/nutrition): received 401 HTTP response
+2026-04-27 08:55:52 [INFO] news: NewsAPI search 'health' → 0 articles
+2026-04-27 08:55:52 [INFO] generator: OpenAI unavailable — trying Ollama
+2026-04-27 08:55:56 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-04-27 08:55:56 [INFO] generator: Both AI unavailable — using template fallback
+2026-04-27 08:55:56 [ERROR] route.generate: /generate-script error: 'charmap' codec can't encode characters in position 520-521: character maps to <undefined>
+Traceback (most recent call last):
+  File [35m"D:\aimediamanager\backend\routes\generate.py"[0m, line [35m49[0m, in [35mgenerate_script[0m
+    [31mdatabase.save_generated[0m[1;31m(topic, idea, content.to_dict())[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"D:\aimediamanager\backend\utils\database.py"[0m, line [35m46[0m, in [35msave_generated[0m
+    [31m_content_table.insert[0m[1;31m({[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+        [1;31m"topic":     topic,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^[0m
+    ...<2 lines>...
+        [1;31m"timestamp": datetime.now(timezone.utc).isoformat()[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m})[0m
+    [1;31m^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m177[0m, in [35minsert[0m
+    [31mself._update_table[0m[1;31m(updater)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\table.py"[0m, line [35m770[0m, in [35m_update_table[0m
+    [31mself._storage.write[0m[1;31m(tables)[0m
+    [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tinydb\storages.py"[0m, line [35m147[0m, in [35mwrite[0m
+    [31mself._handle.write[0m[1;31m(serialized)[0m
+    [31m~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^[0m
+  File [35m"C:\Users\shobh\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py"[0m, line [35m19[0m, in [35mencode[0m
+    return [31mcodecs.charmap_encode[0m[1;31m(input,self.errors,encoding_table)[0m[0]
+           [31m~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mUnicodeEncodeError[0m: [35m'charmap' codec can't encode characters in position 520-521: character maps to <undefined>[0m
+2026-04-27 09:01:25 [INFO] app: Flask app created — routes registered
+2026-04-27 09:01:25 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-27 09:01:27 [INFO] youtube: YouTube API → 15 trending videos
+2026-04-27 09:01:28 [ERROR] reddit: Reddit PRAW error (r/popular): received 401 HTTP response
+2026-04-27 09:01:29 [ERROR] reddit: Reddit PRAW error (r/all): received 401 HTTP response
+2026-04-27 09:01:30 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-27 09:01:30 [INFO] app: Trend cache pre-warmed
+2026-04-27 09:01:39 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-04-27 09:01:45 [INFO] youtube: YouTube search 'Khalnayak Returns - Teaser | Sanjay Dutt | Madhuri Dixit | Khalnayak Returns Trailer | Khalnayak 2' → 30 videos
+2026-04-27 09:01:46 [ERROR] reddit: PRAW subreddit error (r/artificial): received 401 HTTP response
+2026-04-27 09:01:48 [ERROR] reddit: PRAW subreddit error (r/ChatGPT): received 401 HTTP response
+2026-04-27 09:01:49 [ERROR] reddit: PRAW subreddit error (r/singularity): received 401 HTTP response
+2026-04-27 09:01:50 [INFO] news: NewsAPI search 'Khalnayak Returns - Teaser | Sanjay Dutt | Madhuri Dixit | Khalnayak Returns Trailer | Khalnayak 2' → 0 articles
+2026-04-27 09:01:50 [INFO] route.ideas: GET /ideas topic='Khalnayak Returns - Teaser | Sanjay Dutt | Madhuri Dixit | Khalnayak Returns Trailer | Khalnayak 2' → 28 ideas
+2026-04-27 09:02:09 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-04-27 09:02:11 [ERROR] reddit: PRAW subreddit error (r/health): received 401 HTTP response
+2026-04-27 09:02:12 [ERROR] reddit: PRAW subreddit error (r/medicine): received 401 HTTP response
+2026-04-27 09:02:15 [ERROR] reddit: PRAW subreddit error (r/nutrition): received 401 HTTP response
+2026-04-27 09:02:16 [INFO] news: NewsAPI search 'health' → 19 articles
+2026-04-27 09:02:16 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-04-27 09:02:23 [INFO] youtube: YouTube search 'health' → 10 videos
+2026-04-27 09:02:24 [ERROR] reddit: PRAW subreddit error (r/health): received 401 HTTP response
+2026-04-27 09:02:26 [ERROR] reddit: PRAW subreddit error (r/medicine): received 401 HTTP response
+2026-04-27 09:02:27 [ERROR] reddit: PRAW subreddit error (r/nutrition): received 401 HTTP response
+2026-04-27 09:02:28 [INFO] news: NewsAPI search 'health' → 0 articles
+2026-04-27 09:02:28 [INFO] generator: OpenAI unavailable — trying Ollama
+2026-04-27 09:02:32 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-04-27 09:02:32 [INFO] generator: Both AI unavailable — using template fallback
+2026-04-27 09:02:32 [INFO] route.generate: POST /generate-script topic='health' idea='Eating Healthy but NO RESULTS ? #fitness'
+2026-04-27 09:02:42 [INFO] route.generate: POST /generate-video → job_id=36a099b6 topic='health'
+2026-04-27 09:02:54 [ERROR] video: Video job 36a099b6 failed: 'ImageClip' object has no attribute 'set_duration'
+2026-04-27 09:06:39 [INFO] app: Flask app created — routes registered
+2026-04-27 09:06:40 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-27 09:06:40 [INFO] app: Trend cache pre-warmed
+2026-04-27 09:07:39 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-04-27 09:07:44 [INFO] youtube: YouTube search '1 Day vs 50,000 Day Build Challenge' → 30 videos
+2026-04-27 09:07:45 [ERROR] reddit: PRAW subreddit error (r/popular): received 401 HTTP response
+2026-04-27 09:07:47 [INFO] news: NewsAPI search '1 Day vs 50,000 Day Build Challenge' → 0 articles
+2026-04-27 09:07:48 [INFO] route.ideas: GET /ideas topic='1 Day vs 50,000 Day Build Challenge' → 27 ideas
+2026-04-27 09:07:55 [INFO] youtube: YouTube search '1 Day vs 50,000 Day Build Challenge' → 10 videos
+2026-04-27 09:07:56 [ERROR] reddit: PRAW subreddit error (r/popular): received 401 HTTP response
+2026-04-27 09:07:57 [INFO] news: NewsAPI search '1 Day vs 50,000 Day Build Challenge' → 0 articles
+2026-04-27 09:07:57 [INFO] generator: OpenAI unavailable — trying Ollama
+2026-04-27 09:08:01 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-04-27 09:08:01 [INFO] generator: Both AI unavailable — using template fallback
+2026-04-27 09:08:01 [INFO] route.generate: POST /generate-script topic='1 Day vs 50,000 Day Build Challenge' idea='1 DAY EARNING FROME PANI PURI STALL😱🔥#sh'
+2026-04-27 09:08:04 [INFO] route.generate: POST /generate-video → job_id=4a4d3ac2 topic='1 Day vs 50,000 Day Build Challenge'
+2026-04-27 09:09:25 [INFO] video: Video job 4a4d3ac2 complete: D:\aimediamanager\backend\video_output\4a4d3ac2.mp4
+2026-04-27 09:19:36 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-04-27 09:19:40 [INFO] youtube: YouTube search '🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' → 30 videos
+2026-04-27 09:19:41 [ERROR] reddit: PRAW subreddit error (r/popular): received 401 HTTP response
+2026-04-27 09:19:42 [INFO] news: NewsAPI search '🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' → 0 articles
+2026-04-27 09:19:42 [INFO] route.ideas: GET /ideas topic='🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' → 1 ideas
+2026-04-27 09:19:46 [INFO] youtube: YouTube search '🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' → 10 videos
+2026-04-27 09:19:47 [ERROR] reddit: PRAW subreddit error (r/popular): received 401 HTTP response
+2026-04-27 09:19:49 [INFO] news: NewsAPI search '🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' → 0 articles
+2026-04-27 09:19:49 [INFO] generator: OpenAI unavailable — trying Ollama
+2026-04-27 09:19:53 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-04-27 09:19:53 [INFO] generator: Both AI unavailable — using template fallback
+2026-04-27 09:19:53 [INFO] route.generate: POST /generate-script topic='🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline' idea='🔴 GTA 5 LIVE – DON’T BLINK I USED A SECR'
+2026-04-27 09:20:02 [INFO] route.generate: POST /generate-video → job_id=7c14009b topic='🔴 GTA 5 LIVE – DON’T BLINK I USED A SECRET GTA 5 MOD ON LIVE STREAM#gtalive #gtaonline'
+2026-04-27 09:21:33 [INFO] video: Video job 7c14009b complete: D:\aimediamanager\backend\video_output\7c14009b.mp4
+2026-04-28 06:51:54 [INFO] app: Flask app created — routes registered
+2026-04-28 06:51:54 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-28 06:51:55 [INFO] youtube: YouTube API → 15 trending videos
+2026-04-28 06:51:56 [ERROR] reddit: Reddit PRAW error (r/popular): received 401 HTTP response
+2026-04-28 06:51:57 [ERROR] reddit: Reddit PRAW error (r/all): received 401 HTTP response
+2026-04-28 06:51:58 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-28 06:51:58 [INFO] app: Trend cache pre-warmed
+2026-04-28 19:31:14 [INFO] app: Flask app created — routes registered
+2026-04-28 19:31:14 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-28 19:31:14 [INFO] app: Trend cache pre-warmed
+2026-04-28 19:31:24 [INFO] youtube: YouTube API → 30 trending videos
+2026-04-28 19:31:26 [INFO] reddit: Reddit JSON API r/popular → 30 posts
+2026-04-28 19:31:26 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-28 19:31:26 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-04-28 19:31:30 [INFO] youtube: YouTube search 'House of the Dragon Season 3 | Official Teaser Trailer | HBO Max' → 30 videos
+2026-04-28 19:31:31 [INFO] reddit: Reddit JSON API r/artificial → 11 posts
+2026-04-28 19:31:32 [INFO] reddit: Reddit JSON API r/ChatGPT → 9 posts
+2026-04-28 19:31:33 [INFO] reddit: Reddit JSON API r/singularity → 9 posts
+2026-04-28 19:31:34 [INFO] news: NewsAPI search 'House of the Dragon Season 3 | Official Teaser Trailer | HBO Max' → 5 articles
+2026-04-28 19:31:34 [INFO] route.ideas: GET /ideas topic='House of the Dragon Season 3 | Official Teaser Trailer | HBO Max' → 30 ideas
+2026-04-28 19:31:39 [INFO] youtube: YouTube search 'House of the Dragon Season 3 | Official Teaser Trailer | HBO Max' → 10 videos
+2026-04-28 19:31:40 [INFO] reddit: Reddit JSON API r/artificial → 4 posts
+2026-04-28 19:31:41 [INFO] reddit: Reddit JSON API r/ChatGPT → 2 posts
+2026-04-28 19:31:42 [INFO] reddit: Reddit JSON API r/singularity → 2 posts
+2026-04-28 19:31:42 [INFO] news: NewsAPI search 'House of the Dragon Season 3 | Official Teaser Trailer | HBO Max' → 5 articles
+2026-04-28 19:31:42 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-04-28 19:31:42 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-04-28 19:32:14 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-04-28 19:32:14 [INFO] generator: generator: All AI unavailable → template fallback
+2026-04-28 19:32:14 [INFO] route.generate: POST /generate-script topic='House of the Dragon Season 3 | Official Teaser Trailer | HBO Max'
+2026-04-28 19:32:19 [INFO] route.generate: POST /generate-video → job_id=08cbf815 topic='House of the Dragon Season 3 | Official Teaser Trailer | HBO Max'
+2026-04-28 19:32:40 [WARNING] video: ffmpeg not found — video may buffer slowly on mobile.
+2026-04-28 19:32:40 [INFO] video: Video job 08cbf815 complete: D:\AIMediaManager\backend\video_output\08cbf815.mp4
+2026-04-29 10:33:58 [INFO] app: Flask app created — routes registered
+2026-04-29 10:33:58 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-29 10:33:58 [INFO] youtube: YouTube API → 14 trending videos
+2026-04-29 10:34:00 [INFO] reddit: Reddit JSON API r/popular → 15 posts
+2026-04-29 10:34:02 [INFO] news: NewsAPI headlines → 0 articles
+2026-04-29 10:34:02 [INFO] app: Trend cache pre-warmed
+2026-04-29 10:34:43 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-04-29 10:34:44 [INFO] reddit: Reddit JSON API r/health → 11 posts
+2026-04-29 10:34:46 [INFO] reddit: Reddit JSON API r/medicine → 10 posts
+2026-04-29 10:34:47 [INFO] reddit: Reddit JSON API r/nutrition → 9 posts
+2026-04-29 10:34:48 [INFO] news: NewsAPI search 'health' → 19 articles
+2026-04-29 10:34:48 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-04-29 10:34:53 [INFO] youtube: YouTube search 'health' → 10 videos
+2026-04-29 10:34:54 [INFO] reddit: Reddit JSON API r/health → 4 posts
+2026-04-29 10:34:55 [INFO] reddit: Reddit JSON API r/medicine → 3 posts
+2026-04-29 10:34:57 [INFO] reddit: Reddit JSON API r/nutrition → 2 posts
+2026-04-29 10:34:58 [INFO] news: NewsAPI search 'health' → 0 articles
+2026-04-29 10:34:58 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-04-29 10:34:58 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-04-29 10:35:30 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-04-29 10:35:30 [INFO] generator: generator: All AI unavailable → template fallback
+2026-04-29 10:35:30 [INFO] route.generate: POST /generate-script topic='health'
+2026-04-29 10:35:42 [INFO] route.generate: POST /generate-video → job_id=d92421af topic='health'
+2026-04-29 10:36:09 [WARNING] video: ffmpeg not found — video may buffer slowly on mobile.
+2026-04-29 10:36:09 [INFO] video: Video job d92421af complete: D:\AIMediaManager\backend\video_output\d92421af.mp4
+2026-04-29 11:30:53 [INFO] app: Flask app created — routes registered
+2026-04-29 11:30:53 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-29 11:30:56 [ERROR] youtube: YouTube API error: HTTPSConnectionPool(host='www.googleapis.com', port=443): Max retries exceeded with url: /youtube/v3/videos?part=snippet%2Cstatistics&chart=mostPopular&regionCode=IN&maxResults=15&key=AIzaSyCAgSENblGjgsYvZcS9sJLCigsNw26xLdM (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)')))
+2026-04-29 11:31:01 [ERROR] reddit: Reddit JSON API error (r/popular): HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/popular/hot.json?limit=15 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)')))
+2026-04-29 11:31:04 [ERROR] news: NewsAPI error: HTTPSConnectionPool(host='newsapi.org', port=443): Max retries exceeded with url: /v2/top-headlines?country=in&pageSize=15&apiKey=abed6f9d98bc4239a55d876802c1fa7e (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)')))
+2026-04-29 11:31:04 [INFO] app: Trend cache pre-warmed
+2026-04-29 11:32:04 [INFO] app: Flask app created — routes registered
+2026-04-29 11:32:04 [INFO] app: Background scheduler started — refresh every 30 min
+2026-04-29 11:32:04 [INFO] app: Trend cache pre-warmed
+2026-04-29 11:32:29 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-04-29 11:32:31 [INFO] reddit: Reddit JSON API r/health → 11 posts
+2026-04-29 11:32:33 [INFO] reddit: Reddit JSON API r/medicine → 10 posts
+2026-04-29 11:32:34 [INFO] reddit: Reddit JSON API r/nutrition → 9 posts
+2026-04-29 11:32:35 [INFO] news: NewsAPI search 'health' → 19 articles
+2026-04-29 11:32:35 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-04-29 11:32:45 [INFO] youtube: YouTube search 'health' → 10 videos
+2026-04-29 11:32:45 [INFO] reddit: Reddit JSON API r/health → 4 posts
+2026-04-29 11:32:46 [INFO] reddit: Reddit JSON API r/medicine → 3 posts
+2026-04-29 11:32:48 [INFO] reddit: Reddit JSON API r/nutrition → 2 posts
+2026-04-29 11:32:48 [INFO] news: NewsAPI search 'health' → 0 articles
+2026-04-29 11:32:48 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-04-29 11:32:48 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-04-29 11:33:20 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-04-29 11:33:20 [INFO] generator: generator: All AI unavailable → template fallback
+2026-04-29 11:33:20 [INFO] route.generate: POST /generate-script topic='health'
+2026-05-05 11:02:55 [INFO] app: Flask app created — routes registered
+2026-05-05 11:02:55 [INFO] app: Background scheduler started — refresh every 30 min
+2026-05-05 11:02:56 [INFO] youtube: YouTube API → 15 trending videos
+2026-05-05 11:02:57 [INFO] reddit: Reddit JSON API r/popular → 15 posts
+2026-05-05 11:02:58 [INFO] news: NewsAPI headlines → 0 articles
+2026-05-05 11:02:58 [INFO] app: Trend cache pre-warmed
+2026-05-05 11:03:46 [INFO] youtube: YouTube API → 29 trending videos
+2026-05-05 11:03:47 [INFO] reddit: Reddit JSON API r/popular → 30 posts
+2026-05-05 11:03:48 [INFO] news: NewsAPI headlines → 0 articles
+2026-05-05 11:03:48 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-05-05 11:03:55 [INFO] youtube: YouTube search 'BABYMONSTER - '춤 (CHOOM)' M/V' → 30 videos
+2026-05-05 11:03:56 [INFO] reddit: Reddit JSON API r/popular → 11 posts
+2026-05-05 11:03:57 [INFO] news: NewsAPI search 'BABYMONSTER - '춤 (CHOOM)' M/V' → 0 articles
+2026-05-05 11:03:57 [INFO] route.ideas: GET /ideas topic='BABYMONSTER - '춤 (CHOOM)' M/V' → 30 ideas
+2026-05-05 11:04:02 [INFO] youtube: YouTube search 'BABYMONSTER - '춤 (CHOOM)' M/V' → 10 videos
+2026-05-05 11:04:02 [INFO] reddit: Reddit JSON API r/popular → 4 posts
+2026-05-05 11:04:03 [INFO] news: NewsAPI search 'BABYMONSTER - '춤 (CHOOM)' M/V' → 0 articles
+2026-05-05 11:04:03 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-05-05 11:04:03 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-05-05 11:04:35 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-05-05 11:04:35 [INFO] generator: generator: All AI unavailable → template fallback
+2026-05-05 11:04:35 [INFO] route.generate: POST /generate-script topic='BABYMONSTER - '춤 (CHOOM)' M/V'
+2026-05-05 11:04:45 [INFO] route.generate: POST /generate-video → job_id=5b68b4dd topic='BABYMONSTER - '춤 (CHOOM)' M/V'
+2026-05-05 11:05:17 [WARNING] video: ffmpeg not found — video may buffer slowly on mobile.
+2026-05-05 11:05:17 [INFO] video: Video job 5b68b4dd complete: d:\AIMediaManager\backend\video_output\5b68b4dd.mp4
+2026-05-05 12:14:57 [INFO] app: Flask app created — routes registered
+2026-05-05 12:14:57 [INFO] app: Background scheduler started — refresh every 30 min
+2026-05-05 12:14:58 [INFO] youtube: YouTube API → 15 trending videos
+2026-05-05 12:14:59 [INFO] reddit: Reddit JSON API r/popular → 15 posts
+2026-05-05 12:15:00 [INFO] news: NewsAPI headlines → 0 articles
+2026-05-05 12:15:00 [INFO] app: Trend cache pre-warmed
+2026-05-05 12:15:46 [INFO] app: Flask app created — routes registered
+2026-05-05 12:15:46 [INFO] app: Background scheduler started — refresh every 30 min
+2026-05-05 12:15:46 [INFO] app: Trend cache pre-warmed
+2026-05-05 12:16:10 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-05-05 12:16:11 [INFO] reddit: Reddit JSON API r/health → 11 posts
+2026-05-05 12:16:13 [INFO] reddit: Reddit JSON API r/medicine → 10 posts
+2026-05-05 12:16:14 [INFO] reddit: Reddit JSON API r/nutrition → 9 posts
+2026-05-05 12:16:15 [INFO] news: NewsAPI search 'health' → 22 articles
+2026-05-05 12:16:15 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-05-05 12:16:19 [INFO] youtube: YouTube search 'health' → 10 videos
+2026-05-05 12:16:20 [INFO] reddit: Reddit JSON API r/health → 4 posts
+2026-05-05 12:16:21 [INFO] reddit: Reddit JSON API r/medicine → 3 posts
+2026-05-05 12:16:22 [INFO] reddit: Reddit JSON API r/nutrition → 2 posts
+2026-05-05 12:16:24 [INFO] news: NewsAPI search 'health' → 2 articles
+2026-05-05 12:16:24 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-05-05 12:16:24 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-05-05 12:16:56 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-05-05 12:16:56 [INFO] generator: generator: All AI unavailable → template fallback
+2026-05-05 12:16:56 [INFO] route.generate: POST /generate-script topic='health'
+2026-05-05 16:17:43 [INFO] app: Flask app created — routes registered
+2026-05-05 16:17:43 [INFO] app: Background scheduler started — refresh every 30 min
+2026-05-05 16:17:44 [INFO] youtube: YouTube API → 14 trending videos
+2026-05-05 16:17:45 [INFO] reddit: Reddit JSON API r/popular → 15 posts
+2026-05-05 16:17:46 [INFO] news: NewsAPI headlines → 0 articles
+2026-05-05 16:17:46 [INFO] app: Trend cache pre-warmed
+2026-05-05 16:17:57 [INFO] youtube: YouTube search 'health' → 30 videos
+2026-05-05 16:17:57 [INFO] reddit: Reddit JSON API r/health → 11 posts
+2026-05-05 16:17:59 [INFO] reddit: Reddit JSON API r/medicine → 10 posts
+2026-05-05 16:18:00 [INFO] reddit: Reddit JSON API r/nutrition → 9 posts
+2026-05-05 16:18:03 [INFO] news: NewsAPI search 'health' → 22 articles
+2026-05-05 16:18:03 [INFO] route.ideas: GET /ideas topic='health' → 30 ideas
+2026-05-05 16:36:35 [INFO] app: Flask app created — routes registered
+2026-05-05 16:36:35 [INFO] app: Background scheduler started — refresh every 30 min
+2026-05-05 16:36:35 [INFO] app: Trend cache pre-warmed
+2026-05-05 16:38:05 [INFO] youtube: YouTube API → 29 trending videos
+2026-05-05 16:38:06 [INFO] reddit: Reddit JSON API r/popular → 30 posts
+2026-05-05 16:38:07 [INFO] news: NewsAPI headlines → 0 articles
+2026-05-05 16:38:07 [INFO] route.trends: GET /trends → 30 items (source=all)
+2026-05-05 16:38:18 [INFO] youtube: YouTube search 'The Boys Season 5 Episode 6 Trailer' → 30 videos
+2026-05-05 16:38:19 [INFO] reddit: Reddit JSON API r/artificial → 11 posts
+2026-05-05 16:38:20 [INFO] reddit: Reddit JSON API r/ChatGPT → 9 posts
+2026-05-05 16:38:22 [INFO] reddit: Reddit JSON API r/singularity → 9 posts
+2026-05-05 16:38:26 [INFO] news: NewsAPI search 'The Boys Season 5 Episode 6 Trailer' → 10 articles
+2026-05-05 16:38:27 [INFO] route.ideas: GET /ideas topic='The Boys Season 5 Episode 6 Trailer' → 30 ideas
+2026-05-05 16:38:36 [INFO] youtube: YouTube search 'The Boys Season 5 Episode 6 Trailer' → 10 videos
+2026-05-05 16:38:37 [INFO] reddit: Reddit JSON API r/artificial → 4 posts
+2026-05-05 16:38:38 [INFO] reddit: Reddit JSON API r/ChatGPT → 2 posts
+2026-05-05 16:38:39 [INFO] reddit: Reddit JSON API r/singularity → 2 posts
+2026-05-05 16:38:41 [INFO] news: NewsAPI search 'The Boys Season 5 Episode 6 Trailer' → 10 articles
+2026-05-05 16:38:41 [INFO] generator: generator: Gemini unavailable → trying OpenAI
+2026-05-05 16:38:41 [INFO] generator: generator: OpenAI unavailable → trying Ollama
+2026-05-05 16:39:13 [WARNING] generator: Ollama unavailable: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2026-05-05 16:39:13 [INFO] generator: generator: All AI unavailable → template fallback
+2026-05-05 16:39:13 [INFO] route.generate: POST /generate-script topic='The Boys Season 5 Episode 6 Trailer'
+2026-05-05 16:39:55 [INFO] route.generate: POST /generate-video → job_id=e2f4c118 topic='The Boys Season 5 Episode 6 Trailer'
+2026-05-05 16:40:28 [WARNING] video: ffmpeg not found — video may buffer slowly on mobile.
+2026-05-05 16:40:28 [INFO] video: Video job e2f4c118 complete: d:\AIMediaManager\backend\video_output\e2f4c118.mp4

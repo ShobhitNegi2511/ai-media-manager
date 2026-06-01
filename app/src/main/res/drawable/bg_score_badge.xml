@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Circular badge background used by scoreBadge in item_topic and item_idea.
+     The adapter sets the color dynamically via setBackgroundColor() which
+     replaces the tint but keeps the shape. To preserve the circle when using
+     setBackgroundColor, use a GradientDrawable in code instead — see note below.
+
+     Usage in adapter (recommended):
+       GradientDrawable circle = new GradientDrawable();
+       circle.setShape(GradientDrawable.OVAL);
+       circle.setColor(scoreColor);
+       holder.scoreBadge.setBackground(circle);
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/success" />
+</shape>

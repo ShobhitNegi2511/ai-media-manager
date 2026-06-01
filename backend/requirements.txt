@@ -1,0 +1,36 @@
+# ── Core web framework ────────────────────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+
+# ── HTTP / scraping ───────────────────────────────────────────────────────────
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml>=5.2.2
+praw==7.7.1
+
+# ── AI — Primary: Google Gemini (FREE) ───────────────────────────────────────
+# No extra library needed — uses plain requests to the REST API
+# Get your free key: https://aistudio.google.com/app/apikey
+
+# ── AI — Fallback: OpenAI (optional, paid) ───────────────────────────────────
+openai==1.30.5
+
+# ── ML / scoring — use >= so pip picks a pre-built wheel for your Python ─────
+# scikit-learn 1.5.x has no wheel for Python 3.14; 1.6+ does.
+scikit-learn>=1.6.0
+numpy>=2.1.0
+scipy>=1.14.0
+
+# ── Data / caching ────────────────────────────────────────────────────────────
+tinydb==4.8.0
+diskcache==5.6.3
+
+# ── Video generation ─────────────────────────────────────────────────────────
+moviepy==1.0.3
+Pillow>=10.3.0
+gTTS==2.5.1
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+apscheduler==3.10.4
+colorlog==6.8.0

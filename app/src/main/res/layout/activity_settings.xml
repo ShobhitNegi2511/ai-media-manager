@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/background"
+        app:titleTextColor="@color/textPrimary"
+        app:navigationIconTint="@color/accent" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <!-- Section: SERVER -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SERVER CONNECTION"
+                android:textColor="@color/textTertiary"
+                android:textSize="10sp" android:letterSpacing="0.18"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="14dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Server IP Address"
+                android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxStrokeColor="@color/accent"
+                app:hintTextColor="@color/textSecondary"
+                app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etIp"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/textPrimary" android:inputType="text" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Port"
+                android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxStrokeColor="@color/accent"
+                app:hintTextColor="@color/textSecondary"
+                app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPort"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/textPrimary" android:inputType="number" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView android:id="@+id/tvPingResult"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/textSecondary" android:textSize="13sp"
+                android:fontFamily="sans-serif-light"
+                android:layout_marginBottom="14dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSave"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:text="Save"
+                    android:textColor="@color/black"
+                    android:backgroundTint="@color/accent"
+                    app:cornerRadius="12dp"
+                    android:layout_marginEnd="8dp"
+                    style="@style/Widget.MaterialComponents.Button" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPing"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:text="Ping"
+                    android:textColor="@color/accent"
+                    app:strokeColor="@color/accentDim"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="12dp"
+                    android:backgroundTint="@android:color/transparent"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/divider" android:layout_marginVertical="28dp" />
+
+            <!-- Section: DISPLAY -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="DISPLAY"
+                android:textColor="@color/textTertiary"
+                android:textSize="10sp" android:letterSpacing="0.18"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="16dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="@drawable/bg_surface_elevated"
+                android:paddingHorizontal="16dp" android:paddingVertical="14dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Dark Mode"
+                    android:textColor="@color/textPrimary" android:textSize="15sp" />
+                <Switch android:id="@+id/switchDark"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:thumbTint="@color/accent"
+                    android:trackTint="@color/accentDim" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/divider" android:layout_marginVertical="28dp" />
+
+            <!-- Section: DATA -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="DATA"
+                android:textColor="@color/textTertiary"
+                android:textSize="10sp" android:letterSpacing="0.18"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClearCache"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:text="Clear Server Cache"
+                android:textColor="@color/error"
+                app:strokeColor="#3DEF4444"
+                app:strokeWidth="1dp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="@android:color/transparent"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
